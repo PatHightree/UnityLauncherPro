@@ -386,9 +386,9 @@ namespace UnityLauncherPro
                 //newProcess.StartInfo.WindowStyle = ProcessWindowStyle.Hidden; // needed for unity 2023 for some reason? (otherwise console popups briefly), Cannot use this, whole Editor is invisible then
                 newProcess.Start();
 
-                if (Properties.Settings.Default.closeAfterProject)
+                if (Properties.Settings.Default.minimizeAfterProject)
                 {
-                    Environment.Exit(0);
+                    mainWindow.WindowState = WindowState.Minimized;
                 }
             }
             catch (Exception e)

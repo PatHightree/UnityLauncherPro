@@ -573,7 +573,7 @@ namespace UnityLauncherPro
 
                 // update settings window
                 chkQuitAfterCommandline.IsChecked = Settings.Default.closeAfterExplorer;
-                chkQuitAfterOpen.IsChecked = Settings.Default.closeAfterProject;
+                chkMinimizeAfterOpen.IsChecked = Settings.Default.minimizeAfterProject;
                 chkShowLauncherArgumentsColumn.IsChecked = Settings.Default.showArgumentsColumn;
                 chkShowGitBranchColumn.IsChecked = Settings.Default.showGitBranchColumn;
                 chkGetGitBranchRecursively.IsChecked = Settings.Default.searchGitFolderRecursivly; // FIXME typo
@@ -1779,11 +1779,11 @@ namespace UnityLauncherPro
         }
 
 
-        private void ChkQuitAfterOpen_CheckedChanged(object sender, RoutedEventArgs e)
+        private void ChkMinimizeAfterOpen_CheckedChanged(object sender, RoutedEventArgs e)
         {
             if (this.IsActive == false) return; // dont run code on window init
 
-            Settings.Default.closeAfterProject = (bool)chkQuitAfterOpen.IsChecked;
+            Settings.Default.minimizeAfterProject = (bool)chkMinimizeAfterOpen.IsChecked;
             Settings.Default.Save();
         }
 

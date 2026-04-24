@@ -73,13 +73,13 @@ namespace UnityLauncherPro.Properties {
         
         [global::System.Configuration.UserScopedSettingAttribute()]
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
-        [global::System.Configuration.DefaultSettingValueAttribute("False")]
-        public bool closeAfterProject {
+        [global::System.Configuration.DefaultSettingValueAttribute("True")]
+        public bool minimizeAfterProject {
             get {
-                return ((bool)(this["closeAfterProject"]));
+                return ((bool)(this["minimizeAfterProject"]));
             }
             set {
-                this["closeAfterProject"] = value;
+                this["minimizeAfterProject"] = value;
             }
         }
         
